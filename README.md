@@ -1,5 +1,5 @@
 - mes radios de tune in
-
+- choisis une ville (landmark) et une musique de voyage à jouer à la radio des vidéos "as if" à regarder pour tester la concentration/resté connecté aux medias en jouant 
 ### pour lecouter sur un appareil nest mini
 - ruby tunein.rb
 - python3 generate_google_home_yaml.py
